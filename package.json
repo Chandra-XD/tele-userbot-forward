@@ -1,0 +1,17 @@
+{
+  "name": "tele-userbot-forward",
+  "version": "1.0.0",
+  "description": "Telegram Userbot Filter using GramJS and ESM",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "pm2 start index.js -n bot --time && pm2 logs bot"
+  },
+  "dependencies": {
+    "input": "^1.0.1",
+    "telegram": "^2.26.0"
+  },
+  "devDependencies": {
+    "pm2": "*"
+  }
+}
